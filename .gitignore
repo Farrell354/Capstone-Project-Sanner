@@ -5,4 +5,5 @@ __pycache__/
 storage_arsip/
 *.xlsx
 .streamlit/
-EOFgit add README.md
+EOF
+echo "*.docx"
